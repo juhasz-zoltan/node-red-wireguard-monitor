@@ -4,6 +4,8 @@ A single-tab Node-RED flow that watches the WireGuard peers on your router (Open
 
 ![Dashboard](wireguard-monitor.gif)
 
+▶ Demo video: https://www.youtube.com/watch?v=xBRzbCC34a4
+
 ## Features
 
 - **Peers table:** tunnel and endpoint IP, current rate, a 24-hour traffic graph, total traffic, last handshake, time online today and status for each peer.
